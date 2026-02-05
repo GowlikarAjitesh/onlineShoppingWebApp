@@ -1,0 +1,11 @@
+.navbar {
+  height: 60px;
+}
+
+.nav-link {
+  color: white !important;
+}
+
+.nav-link:hover {
+  border: 1px solid white;
+}
