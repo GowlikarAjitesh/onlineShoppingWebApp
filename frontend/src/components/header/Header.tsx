@@ -11,6 +11,10 @@ import { useSelector, useDispatch } from "react-redux";
 // import { type RootState } from "";
 import { type RootState } from "@reduxjs/toolkit/query";
 import "./Header.css";
+import CartPage from "../../pages/cart/cartPage";
+import { Link, Route, Routes} from "react-router-dom";
+import Home from "../../pages/home/Home";
+import ProductList from "../../pages/productDetails/ProductList";
 
 export default function Header() {
   const count = useSelector((state) =>
@@ -98,13 +102,13 @@ export default function Header() {
             <br />
             <strong>& Orders</strong>
           </Nav.Link>
-
-          <Nav.Link href="#" className="d-flex align-items-center">
+          <Link to="/cart" className="d-flex align-items-center">
             <FaShoppingCart size={22} />
             <span className="ms-1 fw-bold">Cart ({count})</span>
-          </Nav.Link>
+          </Link>
         </Nav>
       </Navbar.Collapse>
     </Navbar>
+
   );
 }
