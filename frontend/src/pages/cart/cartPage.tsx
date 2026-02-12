@@ -11,9 +11,6 @@ type CartItem = {
   image: string;
 };
 
-// const initialCart: CartItem[] = [
-// ];
-
 const CartPage: React.FC = () => {
   const dispatch = useDispatch();
   const cart = useSelector((state) =>
